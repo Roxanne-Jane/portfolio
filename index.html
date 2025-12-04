@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RC Portfolio — Full Site</title>
+  <link rel="stylesheet" href="styles.css">
+  
+</head>
+<body>
+  <!-- Loader element -->
+  <div class="loader">Loading...</div>
+
+  <<header class="header">
+     <a href="#home" class="logo">
+        <img src="images\Pic1.png" alt="RC Logo">
+    </a>
+<!-- HAMBURGER BUTTON (VISIBLE IN MOBILE) -->
+    <div class="menu-btn">
+        ☰
+    </div>
+
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+  <section id="home">
+    <h1>WELCOME TO MY CREATIVE PORTFOLIO</h1>
+    <p>I design modern and interactive digital experiences, focusing on UI/UX, motion, and visual identity.</p>
+  </section>
+
+  <section id="about">
+    <div>
+      <h2>ABOUT ME</h2>
+      <p style="margin-top:12px;opacity:0.85;line-height:1.6">I am a passionate and innovative digital designer with a deep love for creating interactive and visually engaging experiences. With expertise in UI/UX design, branding, web development, and motion graphics, I focus on crafting products that are not only beautiful but also intuitive and user-centered.
+
+Over the years, I have worked on diverse projects—from modern web applications to immersive digital identities—always striving to push the boundaries of creativity. I enjoy turning complex ideas into elegant and functional solutions that delight users. My approach combines a strong eye for aesthetics with a thorough understanding of usability and accessibility principles.
+
+I am highly skilled in tools like Figma, Adobe XD, and Photoshop, and I love prototyping interactive experiences that bring concepts to life. Motion design is a particular passion of mine; I believe smooth animations and subtle interactions can elevate a product and create memorable user journeys.
+
+Beyond design, I am fascinated by emerging trends in technology and design systems. I constantly explore new ways to innovate, from experimenting with micro-interactions to optimizing responsive layouts for every screen. Collaborating with cross-functional teams, I strive to merge creativity with strategic thinking to produce work that resonates with both clients and users.
+
+In essence, I am driven by curiosity, fueled by creativity, and committed to building digital experiences that are as functional as they are visually striking. Every project is an opportunity to learn, challenge norms, and create something meaningful in the digital landscape.</p>
+      <p style="margin-top:14px;opacity:0.85">Skills: UI/UX, Figma, Prototyping, Branding, Web Design</p>
+    </div>
+    <img src="images\Pic2.png"alt="Picture 2">
+  </section>
+
+  <section id="services">
+    <h2>SERVICES</h2>
+    <div class="service-grid">
+      <div class="service">
+        <h3>UI/UX Design</h3>
+        <p>Clean, modern and usable designs for apps and websites.</p>
+      </div>
+      <div class="service">
+        <h3>Web Development</h3>
+        <p>Responsive and functional front-end development.</p>
+      </div>
+      <div class="service">
+        <h3>Brand Identity</h3>
+        <p>Logos, color systems, and visual identity foundations.</p>
+      </div>
+    </div>
+  </section>
+
+ <section id="contact">
+  <h2>Contact Me</h2>
+  <form id="contact-form" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<div class="top-bar">
+    <div class="top-left">
+        <a href="https://www.facebook.com/roxanne.jane.cabalquinto.2024/" target="_blank">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook">
+        </a>
+        <a href="https://instagram.com/yourprofile" target="_blank">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram">
+        </a>
+        <a href="https://www.linkedin.com/in/roxanne-jane-cabalquinto-854516294/" target="_blank">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn">
+        </a>
+    </div>
+    <a href="index.html" class="logo-link">
+        <img src="images\Pic1.png" class="logo">
+    </a>
+
+    <div class="top-right">
+        <p>cabalquintoroxannejane11@gmail.com</p>
+    </div>
+</div>
+
+
+  <footer style="text-align:center;padding:20px;color:#777;font-size:14px">© 2025 Your Portfolio — All rights reserved</footer>
+
+  <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init("RlCX3f5VbM22C9wB7"); // Replace with your EmailJS public key
+  })();
+</script>
+
+  <script src="script.js"></script>
+  
+</body>
+</html>
